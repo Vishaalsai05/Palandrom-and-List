@@ -1,0 +1,3 @@
+a="Hai"
+
+print(a)
